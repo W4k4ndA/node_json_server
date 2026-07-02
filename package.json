@@ -1,0 +1,17 @@
+{
+  "name": "proyecto_json_server",
+  "version": "0.0.1",
+  "description": "Se armara un pequeño servidor con informacion de cursos",
+  "license": "ISC",
+  "author": "W4k4ndA",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "json-server --watch db.json --port 3000",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}

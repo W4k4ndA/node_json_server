@@ -1,0 +1,125 @@
+{
+  "profesores": [
+    {
+      "nombre": "sergie",
+      "apellido": "code",
+      "materias": [
+        {
+          "nombre": "NodeJS desde cero"
+        },
+        {
+          "nombre": "React desde cero"
+        },
+        {
+          "nombre": "Javascript desde cero"
+        },
+        {
+          "nombre": "Vue.js desde cero"
+        },
+        {
+          "nombre": "Python desde cero"
+        },
+        {
+          "nombre": "Angular 17 desde cero"
+        }
+      ],
+      "id": "6TdOqpnATr4"
+    },
+    {
+      "nombre": "W4k4ndA",
+      "apellido": "",
+      "materias": [
+        {
+          "nombre": "Python desde cero"
+        },
+        {
+          "nombre": "C++ desde cero"
+        },
+        {
+          "nombre": "ESP32 desde cero"
+        },
+        {
+          "nombre": "Fisica"
+        }
+      ],
+      "id": "cqKRCbmmCas"
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Maria",
+      "apellido": "Rodriguez",
+      "promedio": 8.2,
+      "id": "qsjLwfCOm4E"
+    },
+    {
+      "nombre": "Alfonsina",
+      "apellido": "Storni",
+      "promedio": 10,
+      "id": "79JfpZ_IU48"
+    },
+    {
+      "nombre": "Carlos",
+      "apellido": "Pérez",
+      "promedio": 9.5,
+      "id": "1OLG1q__Dk0"
+    },
+    {
+      "nombre": "Ana",
+      "apellido": "García",
+      "promedio": 8.8,
+      "id": "FI0TAAcrWV8"
+    },
+    {
+      "nombre": "Maria",
+      "apellido": "López",
+      "promedio": 7.5,
+      "id": "tW20sA6P9oc"
+    },
+    {
+      "nombre": "Pedro",
+      "apellido": "Gómez",
+      "promedio": 8,
+      "id": "gM8durV3oMQ"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "NodeJS desde cero",
+      "duracion": 7,
+      "dificultad": "intermedia",
+      "id": "BwNeVcDT02o"
+    },
+    {
+      "nombre": "ReactJS desde cero",
+      "duracion": 5,
+      "dificultad": "intermedia",
+      "id": "rzoijTYU4C8"
+    },
+    {
+      "nombre": "Angular 17 desde cero",
+      "duracion": 8,
+      "dificultad": "alta",
+      "id": "s_Imn2gFylY"
+    },
+    {
+      "nombre": "Javascript desde cero",
+      "duracion": 6,
+      "dificultad": "intermedia",
+      "id": "hBg4E_bw_rY"
+    },
+    {
+      "nombre": "Vue.js desde cero",
+      "duracion": 5,
+      "dificultad": "intermedia",
+      "id": "_E5rR76NLAo"
+    },
+    {
+      "nombre": "Python desde cero",
+      "duracion": 6,
+      "dificultad": "intermedia",
+      "id": "jGFC9Pxt3ME"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

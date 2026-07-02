@@ -1,0 +1,101 @@
+{
+    "profesores": [
+        {
+            "nombre":"sergie",
+            "apellido": "code",
+            "materias": [
+                {
+                    "nombre": "NodeJS desde cero"
+                },
+                
+                {
+                    "nombre": "React desde cero"
+                },
+                
+                {
+                    "nombre": "Javascript desde cero"
+                },
+                {
+                    "nombre": "Vue.js desde cero"
+                },
+                {
+                    "nombre": "Python desde cero"
+                },
+                {
+                    "nombre": "Angular 17 desde cero"
+                }
+            ]
+        }
+    ],
+    "alumnos":[
+        {
+            "nombre":"Maria",
+            "apellido": "Rodriguez",
+            "promedio":8.2
+        },
+        {
+            "nombre":"Alfonsina",
+            "apellido": "Storni",
+            "promedio":10
+        },
+        
+        {
+            "nombre":"Carlos",
+            "apellido": "Pérez",
+            "promedio":9.5
+        },
+        {
+            "nombre":"Ana",
+            "apellido": "García",
+            "promedio":8.8
+        },
+        {
+            "nombre":"Maria",
+            "apellido": "López",
+            "promedio":7.5
+        },
+        {
+            "nombre":"Pedro",
+            "apellido": "Gómez",
+            "promedio":8.0
+        }
+
+    ],
+
+    "cursos": [
+        {
+            "nombre": "NodeJS desde cero",
+            "duracion": 7,
+            "dificultad": "intermedia"
+
+        },
+          {
+            "nombre": "ReactJS desde cero",
+            "duracion": 5,
+            "dificultad": "intermedia"
+        },
+          {
+            "nombre": "Angular 17 desde cero",
+            "duracion": 8,
+            "dificultad": "alta"
+
+        },
+
+        {
+            "nombre": "Javascript desde cero",
+            "duracion": 6,
+            "dificultad": "intermedia"
+
+        },
+        {
+            "nombre": "Vue.js desde cero",
+            "duracion": 5,
+            "dificultad": "intermedia"
+        },
+        {
+            "nombre": "Python desde cero",
+            "duracion": 6,
+            "dificultad": "intermedia"
+        }
+    ]
+}
